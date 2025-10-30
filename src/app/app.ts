@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { TravelFormComponent } from './registerForm/travel-form-component/travel-form-component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [TravelFormComponent],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

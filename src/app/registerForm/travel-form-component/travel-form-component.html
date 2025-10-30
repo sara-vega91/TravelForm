@@ -1,0 +1,55 @@
+<h1>TRAVEL FORM</h1>
+
+<form>
+    <fieldset>
+        <legend class="fieldset">PERSONAL INFORMATION</legend>
+
+        <label for="name">FULL NAME</label>
+        <input type="text" id="name">
+
+        <label for="email">EMAIL</label>
+        <input type="email" id="email" name="email">
+
+        <label for="telephoneNumber">TELEPHONE NUMBER</label>
+        <input type="tel" id="telephoneNumber" name="telephoneNumber">
+    </fieldset>
+
+    <fieldset>
+        <legend class="fieldset">TRAVEL DETAILS</legend>
+        <label for="destination">DESTINATION</label>
+        <select id="destination" name="destination">
+            <option value="paris">PARIS</option>
+            <option value="london">LONDON</option>
+            <option value="roma">ROMA</option>
+            <option value="madrid">MADRID</option>
+            <option value="berlin">BERLIN</option>
+            <option value="bruselas">BRUSELAS</option>
+        </select>
+
+        <label for="departureDate">DEPARTURE DATE</label>
+        <input type="date" id="departureDate" name="departureDate">
+
+        <label for="returnDate">RETURN DATE</label>
+        <input type="date" id="returnDate" name="returnDate">
+
+        <label for="passengerNumbers">NUMBER OF PASSENGERS</label>
+        <input type="number" id="passengerNumbers" name="passengerNumbers" min="1" max="5">
+    </fieldset>
+
+    <fieldset>
+        <legend class="fieldset">PREFERENCES</legend>
+        <label for="transportation">TRANSPORT</label>
+
+        <input type="radio" class="transportation" name="transportation" value="plane">plane
+        <input type="radio" class="transportation" name="transportation" value="train">train
+        <input type="radio" class="transportation" name="transportation" value="boat">boat
+
+        <label for="extra">EXTRAS</label>
+        <input type="checkbox" name="extra" id="extraLuggage"> extra luggage
+        <input type="checkbox" name="extra" id="travelInsurance"> travel insurance
+        <input type="checkbox" name="extra" id="mealIncluded"> meal included
+
+    </fieldset>
+
+
+</form>
